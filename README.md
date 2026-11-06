@@ -20,6 +20,8 @@ We are based at James Cook University (Townsville, Australia), and our work span
 
 🔬 **[RummerLab](https://rummerlab.com/)** – Our research group, projects, and publications.
 
+🏝️ **[Fenua FINdex](https://fenuafindex.com/)** - Exploring and documenting the marine biodiversity of French Polynesia.
+
 📢 **[Dr. Jodie Rummer](https://jodierummer.com/)** – Outreach, media, and advocacy for ocean conservation.
 
 ## Connect With Us
@@ -28,6 +30,6 @@ We are based at James Cook University (Townsville, Australia), and our work span
 
 🐦 Follow Dr. Rummer on [Bluesky](https://bsky.app/profile/physiologyfish.bsky.social) for the latest research updates.
 
-📸 Check out our lab in action on [Instagram](https://www.instagram.com/rummerlab/)
+📸 Follow us on Instagram: [RummerLab](https://www.instagram.com/rummerlab/), [Physioshark](https://www.instagram.com/physioshark/), and [Dr. Jodie Rummer](https://www.instagram.com/rummerjodie/) for research updates, fieldwork adventures, and behind-the-scenes insights.
 
 🔬 *Advancing marine science for a sustainable future!* 🌱
